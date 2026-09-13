@@ -86,7 +86,8 @@ page=\number\c@page, col=\number\pcol@currcol\space -> \number\pcol@nextcol
 \newskip\xreffootskip\xreffootskip=0.5\baselineskip
 
 \def\footnoteX#1{%
-  \refstepcounter{xfootnote}%
+%  \refstepcounter{xfootnote}%
+  \stepcounter{xfootnote}%
   \protected@xdef\@thefnmark{\thexfootnote}%
   \ifxfndebug\typeout{XNOTE: footnote \thexfootnote\space with text #1}\fi%
   \@footnotemark%

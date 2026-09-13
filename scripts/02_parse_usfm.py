@@ -134,7 +134,7 @@ def insert_footnotes(verses: dict, footnotes: dict) -> dict:
         ft = m.group(3)
         full = m.group(4)
         if debug:
-            print(f"ft={{{ft}}}\nchapter={{{chapter}}}")
+            print(f"ft={{{ft}}}\nchapter={{{chapter}}}\nverse={{{verse}}}\nfull={{{full}}}")
         note = footnotes[(ft, chapter)]
         if full == "1":
             footnote = FOOTNOTE_DELIM + note[0]+ft + FOOTNOTE_DELIM
@@ -147,6 +147,7 @@ def insert_footnotes(verses: dict, footnotes: dict) -> dict:
         return footnote
 
     def process(s):
+        s = re.sub(r"\\fqa\s+([^\\]*?)\s+\\fqa\s+", r"\\fqa \1 ", s)
         pat = re.compile(FOOTNOTE_DELIM + r"BEGIN(\d+):(\d+[a-z]?)" + FOOTNOTE_DELIM + r"(.+?)" + FOOTNOTE_DELIM + r"([01])END" + FOOTNOTE_DELIM)
         result = []
         last = 0

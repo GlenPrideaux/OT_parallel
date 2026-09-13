@@ -11,6 +11,7 @@
 \usepackage{multicol}
 \usepackage{tocloft}
 \usepackage{xfootnotes}
+\usepackage{xstring}
 %\let\xref\footnote
 %\xfndebugtrue
 
@@ -19,15 +20,14 @@
 \WarningFilter{microtype}{Unknown slot number of character}
 
 \pagestyle{fancy}
+\newcommand{\CurrentBook}{}
+\newcommand{\CurrentChapter}{}
+\newcommand{\literalchapter}{Chapter}
 
 \fancyhf{}                 % clear all header and footer fields
 \fancyhead[LE,RO]{\thepage}   % page numbers outer edge
-\fancyhead[LO]{\leftmark}     % left page, inner header
-\fancyhead[RE]{\rightmark}    % right page, inner header
-
-\fancyhead[LE]{}
-\fancyhead[RO]{\rightmark}
-\fancyhead[LO,RE]{\thepage}
+\fancyhead[LO]{\CurrentChapter}     % odd page, inner header
+\fancyhead[RE]{\CurrentBook}    % even page, inner header
 
 \renewcommand{\thefootnote}{\alphalph{\value{footnote}}}
 
@@ -121,32 +121,39 @@
     \leftskip=#1em%
    \noindent#2\par}%
 }
+
 \newif\iffirstchapter
 \newcommand{\bookintrotext}{}
 \newcommand{\BookHeading}[1]{%
   \cleardoublepage
   \chapter*{#1}
   \addcontentsline{toc}{chapter}{#1}
-  \fancyhead[LE]{#1}
+  \gdef\CurrentBook{#1}%
+  \markboth{#1}{}
   \global\firstchaptertrue
   \bookintrotext
 }
-\newcommand{\literalchapter}{Chapter}
 \newcommand{\ChapterHeading}[1]{%
+  \IfBeginWith{#1}{*}{%
+    \StrGobbleLeft{#1}{1}[\ChapterNumber]%
+    \clearpage
+  }{%
+    \def\ChapterNumber{#1}%
+    \Needspace{9\baselineskip}%
+  }%
+  \xdef\CurrentChapter{\literalchapter\space \ChapterNumber}%
   \vspace{1.5em}%
-  \Needspace{9\baselineskip}%
   \begin{center}
-    \large\bfseries \literalchapter\space #1\par
+    \large\bfseries \literalchapter\space \ChapterNumber\par
   \end{center}
-  \vspace{0.75em}
-  \fancyhead[RO]{\literalchapter\space #1}
+  \vspace{0.75em}%
 }
 \newcommand{\columnHead}[1]{%
   \hspace*{-0.5\verselabelwidth}%
   \small (#1)\par
   \setcounter{footnote}{0}
 %  \typeout{*** XFN *** reset check: col=#1\space firstchapter=\iffirstchapter TRUE\else FALSE\fi, xfootnote before=\arabic{xfootnote}}
-  \iffirstchapter\setcounter{xfootnote}{0}\fi
+%  \iffirstchapter\setcounter{xfootnote}{0}\fi
 }  
 \newcommand{\columnAHead}{\columnHead{WEB}}
 \newcommand{\columnBHead}{\columnHead{LXX}}

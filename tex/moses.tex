@@ -1,5 +1,44 @@
+\ifdefined\sourcedir\else
+  \def\local{}
+  \input{preamble.tex}
+  \begin{document}
+  \def\propertitle{The Book of Moses }
+  \frontmatter
+  \input{title.tex}
+  \input{copyright.tex}
+  \input{intro.tex}
+  \mainmatter
+\fi
 \input{\sourcedir/002-Genesis_parallel.tex}
+{
+\renewcommand{\bookintrotext}{%
+\textit{
+NOTE: In chapters 36--39, the ordering of the LXX is significantly different from that of the Hebrew. This edition principally follows the order of the Hebrew, with the LXX column rearranged to match parallel passages. The last five chapters are repeated at the end of the book in LXX order for the benefit of those interested in reading the text in the order it is presented in Greek.}\par
+\textit{The approximate correspondence (in LXX order) is tabulated below.
+}
+
+\vspace{4pt}
+\begin{tabular}{ll}
+\hline
+\textbf{LXX} & \textbf{Corresponding MT} \\
+\hline
+36:1--8   & 36:1--8 \\
+no match  & 36:10--34\\
+36:8--38  & 39:1--31 \\
+37:1--6  & 36:9, 36:35-38 \\
+37:7--21 & 38:9--23 \\
+38:1--27  & 37:1--29; 38:1--8 \\
+39:1--10  & 38:24--31\\
+39:11--23  & 39:32--43 \\
+40:1--38  & 40:1--38 \\
+\hline
+\end{tabular}
+}
 \input{\sourcedir/003-Exodus_parallel}
+}
 \input{\sourcedir/004-Leviticus_parallel}
 \input{\sourcedir/005-Numbers_parallel}
-\input{\sourcedir/006-Deuteronomy_parallel}
+%\input{\sourcedir/006-Deuteronomy_parallel}
+\ifdefined\local
+  \end{document}
+\fi

@@ -10,6 +10,9 @@ PROGRESS :=
 else
 PROGRESS := --progress
 endif
+ifeq ($(DEBUG),1)
+PY_FLAGS += --debug
+endif
 
 DEPS_DIR := build/
 

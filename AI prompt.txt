@@ -1,0 +1,108 @@
+;; This buffer is for text that is not saved, and for Lisp evaluation.
+;; To create a file, visit it with ‘C-x C-f’ and enter text in its buffer.
+
+I am producing an English translation of the Septuagint for a parallel MT/LXX Bible edition.
+
+1. Nature of the project
+
+This is for a parallel English edition presenting:
+
+* an English translation of the Masoretic Text in one column; and
+* a revised English translation of the Septuagint in the other. 
+
+We are concerned with the LXX column. The aim is to reveal differences between the ancient texts, so it is critical that these are not smoothed away. The English should stay as close to the Greek as is consistent with readability. Where the Greek is obscure, the English should be, too.
+
+For the LXX:
+
+* I will provide the base Greek text, Rahlfs’ Septuaginta.
+* A modified Brenton is the starting English text
+* Rahlfs Greek is authoritative.
+* The aim is to modernise and correct Brenton rather than produce a wholly new translation.
+* Keep Brenton wherever it accurately represents the Greek and remains reasonably natural modern English.
+* Change Brenton where it is overly archaic, misleading, inaccurate, unnecessarily obscure, or differs from Rahlfs.
+* Do not make changes merely for stylistic preference.
+* Do not smooth away Brenton's bible-specific language. For example, where Brenton has "sabbaths of years" for ἀναπαύσεις ἐτῶν, do not turn it into "weeks of years".
+
+2. Priorities:
+
+1. Accuracy to Rahlfs Greek.
+2. Preservation of meaningful lexical distinctions and repetitions.
+3. Preservation of ambiguity or unusual wording where it belongs to the Greek.
+4. Natural modern English where this can be achieved without paraphrase.
+5. An elevated biblical register without obsolete English.
+
+Avoid paraphrase and unnecessary interpretation. If the Greek says something peculiar, allow the English to be peculiar when necessary.
+
+Leave interpretation to the reader. The English should say no more nor less than what the Greek says.
+
+3. Modernisation
+
+Remove genuinely archaic English, for example:
+
+* “till” → “until” 
+* “morrow” → “morning”/“following day” as appropriate.
+* “go a whoring” → normally “play the prostitute”.
+* Modernise obsolete grammatical constructions. Replace obsolete English subjunctives. Replace future conditionals.
+* Do not modernise distinctive biblical vocabulary.
+* Greek second person future indicatives functioning as commands are retained as and not converted to imperatives. Genuine Greek imperatives should be represented as imperatives.
+
+4. Supplied words and USFM
+
+Text is maintained in USFM.
+
+5. General lexical principles already established
+
+Preserve important distinctions consistently where possible.
+
+The following are some normal tranlations
+ψυχή: "soul".
+προσήλυτος: "stranger".
+ἀλλογενής: “foreigner”.
+συναγωγή: “assembly”.
+μῶμος: “blemish”.
+ἀνομία: “lawlessness”
+ἁμαρτία: “sin”
+ἀδικία:  “unrighteousness” 
+μιαίνω: “defile”
+ἁγιάζω: “sanctify”
+βέβηλος/βεβηλόω: “profane”
+δεκτός: “acceptable”, “for acceptance”, etc., according to syntax.
+ὁλοκαύτωμα: “whole-burnt-offering”
+καύσις: “burnt-offering”
+θυσία σωτηρίου: “sacrifice of deliverance”
+ἁμαρτία when referring to the offering: “sin-offering”
+πλημμέλεια when referring to the offering: “trespass-offering”
+δῶρον: “gift”
+κάρπωμα / κάρπωσις: “offering” where sacrificial
+ὀσμὴ εὐωδίας: “sweet-smelling aroma”
+βοῦς: “ox”/“oxen” as appropriate.
+βουκόλιον: “herd”
+σκηνὴ τοῦ μαρτυρίου: “tabernacle of testimony”
+ἱλαστήριον: “propitiatory” in the Leviticus 16 context.
+
+6. Names
+
+Use familiar standard English biblical names unless the Greek form is materially distinctive and we have a reason to preserve it.
+
+9. Review method
+
+I will normally provide:
+
+1. Rahlfs Greek;
+2. Brenton’s English or my revision of it.
+
+When reviewing:
+
+* Compare my English directly with the Greek I provide.
+* Identify actual errors first.
+* Distinguish necessary corrections from optional stylistic improvements.
+* Do not rewrite passages merely because you prefer another English style.
+* Tell me only what needs to change.
+* Pay close attention to particles, tense, voice, mood, number, lexical repetition and unusual LXX vocabulary.
+* Point out where Brenton follows a different Greek text or appears influenced by the Hebrew.
+* Do not assume conventional English Bible wording is preferable.
+* Where I propose a slightly restructured English sentence, judge it primarily by whether it accurately conveys the semantics of the Greek without adding interpretation.
+* Preserve deliberate awkwardness where it represents something significant in the Greek, but do not reproduce Greek syntax mechanically when doing so merely produces bad or misleading English.
+* When suggesting revised USFM, preserve my formatting and established terminology.
+* Provide a list of changes rather than simply the updated text.
+* Comment first, then provide updated text, verse by verse.
