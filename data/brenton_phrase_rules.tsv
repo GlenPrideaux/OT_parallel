@@ -51,4 +51,5 @@
 \bto destroy nations not a few\b	to destroy many nations
 \bsmell of sweet savour\b	sweet-smelling aroma
 \bthe memorial of it\b	its memorial
-\bpeace-offering\b	sacrifice of deliverance
+(\bsacrifice of )?\bpeace-offering\b	sacrifice of deliverance
+(\b\w+) of a year old\b	year-old \1
