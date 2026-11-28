@@ -53,3 +53,4 @@
 \bthe memorial of it\b	its memorial
 (\bsacrifice of )?\bpeace-offering\b	sacrifice of deliverance
 (\b\w+) of a year old\b	year-old \1
+\\add\s+(is|are|were|to be|am|was|will be)\\add\*	\1

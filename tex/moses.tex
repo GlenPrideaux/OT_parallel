@@ -39,6 +39,10 @@ no match  & 36:10--34\\
 \input{\sourcedir/004-Leviticus_parallel}
 \input{\sourcedir/005-Numbers_parallel}
 \input{\sourcedir/006-Deuteronomy_parallel}
+
 \ifdefined\local
-  \end{document}
+  \def\finishdocument{\end{document}}
+\else
+  \let\finishdocument\relax
 \fi
+\finishdocument
