@@ -1,3 +1,26 @@
+\ifdefined\sourcedir\let\finishdocument\relax\else
+  \def\local{}
+  \def\finishdocument{\end{document}}
+  \input{preamble.tex}
+  \begin{document}
+  \def\propertitle{Joshua, Judges and Ruth }
+  \frontmatter
+  \input{title.tex}
+  \input{copyright.tex}
+  \input{intro.tex}
+  \mainmatter
+\fi
+
+{
+\renewcommand{\bookintrotext}{%
+\textit{
+NOTE: Our Greek reference source, Rahlfs, lists separate readings for the two main texts, Codex Vaticanus (B) and Codex Alexandrinus (A), in part of chapters 15, 18 and 19 of Joshua. Vaticanus is Rahlfs' principal source (and therefore also ours). For these chapters the alternate Alexandrinus reading is shown in a third column. The translation for this third column is AI-generated and has not been manually checked.
+}
+}
+\renewcommand{\columnCHead}{\columnHead{LXX [A]}}
+\renewcommand{\columnBHead}{\columnHead{LXX [B]}}
 \input{\sourcedir/007-Joshua_parallel.tex}
+}
 \input{\sourcedir/008-Judges_parallel.tex}
 \input{\sourcedir/009-Ruth_parallel.tex}
+\finishdocument
