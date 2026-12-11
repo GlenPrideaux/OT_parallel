@@ -1,0 +1,40 @@
+book_name,file_name
+Genesis,build/json/WEB/02-GENeng-web.json
+Exodus,build/json/WEB/03-EXOeng-web.json
+Leviticus,build/json/WEB/04-LEVeng-web.json
+Numbers,build/json/WEB/05-NUMeng-web.json
+Deuteronomy,build/json/WEB/06-DEUeng-web.json
+Joshua,build/json/WEB/07-JOSeng-web.json
+Judges,build/json/WEB/08-JDGeng-web.json
+Ruth,build/json/WEB/09-RUTeng-web.json
+1 Samuel,build/json/WEB/10-1SAeng-web.json
+2 Samuel,build/json/WEB/11-2SAeng-web.json
+1 Kings,build/json/WEB/12-1KIeng-web.json
+2 Kings,build/json/WEB/13-2KIeng-web.json
+1 Chronicles,build/json/WEB/14-1CHeng-web.json
+2 Chronicles,build/json/WEB/15-2CHeng-web.json
+Ezra,build/json/WEB/16-EZReng-web.json
+Nehemiah,build/json/WEB/17-NEHeng-web.json
+Esther,build/json/WEB/18-ESTeng-web.json
+Job,build/json/WEB/19-JOBeng-web.json
+Psalms,build/json/WEB/20-PSAeng-web.json
+Proverbs,build/json/WEB/21-PROeng-web.json
+Ecclesiastes,build/json/WEB/22-ECCeng-web.json
+Song of Solomon,build/json/WEB/23-SNGeng-web.json
+Isaiah,build/json/WEB/24-ISAeng-web.json
+Jeremiah,build/json/WEB/25-JEReng-web.json
+Lamentations,build/json/WEB/26-LAMeng-web.json
+Ezekiel,build/json/WEB/27-EZKeng-web.json
+Daniel,build/json/WEB/28-DANeng-web.json
+Hosea,build/json/WEB/29-HOSeng-web.json
+Joel,build/json/WEB/30-JOLeng-web.json
+Amos,build/json/WEB/31-AMOeng-web.json
+Obadiah,build/json/WEB/32-OBAeng-web.json
+Jonah,build/json/WEB/33-JONeng-web.json
+Micah,build/json/WEB/34-MICeng-web.json
+Nahum,build/json/WEB/35-NAMeng-web.json
+Habakkuk,build/json/WEB/36-HABeng-web.json
+Zephaniah,build/json/WEB/37-ZEPeng-web.json
+Haggai,build/json/WEB/38-HAGeng-web.json
+Zechariah,build/json/WEB/39-ZECeng-web.json
+Malachi,build/json/WEB/40-MALeng-web.json

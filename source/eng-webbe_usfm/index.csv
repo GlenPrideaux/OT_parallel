@@ -1,0 +1,84 @@
+book_name,file_name
+Preface,build/json/WEBBE/00-FRTeng-webbe.json
+Genesis,build/json/WEBBE/02-GENeng-webbe.json
+Exodus,build/json/WEBBE/03-EXOeng-webbe.json
+Leviticus,build/json/WEBBE/04-LEVeng-webbe.json
+Numbers,build/json/WEBBE/05-NUMeng-webbe.json
+Deuteronomy,build/json/WEBBE/06-DEUeng-webbe.json
+Joshua,build/json/WEBBE/07-JOSeng-webbe.json
+Judges,build/json/WEBBE/08-JDGeng-webbe.json
+Ruth,build/json/WEBBE/09-RUTeng-webbe.json
+1 Samuel,build/json/WEBBE/10-1SAeng-webbe.json
+Glossary,build/json/WEBBE/106-GLOeng-webbe.json
+2 Samuel,build/json/WEBBE/11-2SAeng-webbe.json
+1 Kings,build/json/WEBBE/12-1KIeng-webbe.json
+2 Kings,build/json/WEBBE/13-2KIeng-webbe.json
+1 Chronicles,build/json/WEBBE/14-1CHeng-webbe.json
+2 Chronicles,build/json/WEBBE/15-2CHeng-webbe.json
+Ezra,build/json/WEBBE/16-EZReng-webbe.json
+Nehemiah,build/json/WEBBE/17-NEHeng-webbe.json
+Esther,build/json/WEBBE/18-ESTeng-webbe.json
+Job,build/json/WEBBE/19-JOBeng-webbe.json
+Psalms,build/json/WEBBE/20-PSAeng-webbe.json
+Proverbs,build/json/WEBBE/21-PROeng-webbe.json
+Ecclesiastes,build/json/WEBBE/22-ECCeng-webbe.json
+Song of Solomon,build/json/WEBBE/23-SNGeng-webbe.json
+Isaiah,build/json/WEBBE/24-ISAeng-webbe.json
+Jeremiah,build/json/WEBBE/25-JEReng-webbe.json
+Lamentations,build/json/WEBBE/26-LAMeng-webbe.json
+Ezekiel,build/json/WEBBE/27-EZKeng-webbe.json
+Daniel,build/json/WEBBE/28-DANeng-webbe.json
+Hosea,build/json/WEBBE/29-HOSeng-webbe.json
+Joel,build/json/WEBBE/30-JOLeng-webbe.json
+Amos,build/json/WEBBE/31-AMOeng-webbe.json
+Obadiah,build/json/WEBBE/32-OBAeng-webbe.json
+Jonah,build/json/WEBBE/33-JONeng-webbe.json
+Micah,build/json/WEBBE/34-MICeng-webbe.json
+Nahum,build/json/WEBBE/35-NAMeng-webbe.json
+Habakkuk,build/json/WEBBE/36-HABeng-webbe.json
+Zephaniah,build/json/WEBBE/37-ZEPeng-webbe.json
+Haggai,build/json/WEBBE/38-HAGeng-webbe.json
+Zechariah,build/json/WEBBE/39-ZECeng-webbe.json
+Malachi,build/json/WEBBE/40-MALeng-webbe.json
+Tobit,build/json/WEBBE/41-TOBeng-webbe.json
+Judith,build/json/WEBBE/42-JDTeng-webbe.json
+Esther (Greek),build/json/WEBBE/43-ESGeng-webbe.json
+Wisdom of Solomon,build/json/WEBBE/45-WISeng-webbe.json
+Sirach,build/json/WEBBE/46-SIReng-webbe.json
+Baruch,build/json/WEBBE/47-BAReng-webbe.json
+1 Maccabees,build/json/WEBBE/52-1MAeng-webbe.json
+2 Maccabees,build/json/WEBBE/53-2MAeng-webbe.json
+1 Esdras,build/json/WEBBE/54-1ESeng-webbe.json
+Prayer of Manasses,build/json/WEBBE/55-MANeng-webbe.json
+Psalm 151,build/json/WEBBE/56-PS2eng-webbe.json
+3 Maccabees,build/json/WEBBE/57-3MAeng-webbe.json
+2 Esdras,build/json/WEBBE/58-2ESeng-webbe.json
+4 Maccabees,build/json/WEBBE/59-4MAeng-webbe.json
+Daniel (Greek),build/json/WEBBE/66-DAGeng-webbe.json
+Matthew,build/json/WEBBE/70-MATeng-webbe.json
+Mark,build/json/WEBBE/71-MRKeng-webbe.json
+Luke,build/json/WEBBE/72-LUKeng-webbe.json
+John,build/json/WEBBE/73-JHNeng-webbe.json
+Acts,build/json/WEBBE/74-ACTeng-webbe.json
+Romans,build/json/WEBBE/75-ROMeng-webbe.json
+1 Corinthians,build/json/WEBBE/76-1COeng-webbe.json
+2 Corinthians,build/json/WEBBE/77-2COeng-webbe.json
+Galatians,build/json/WEBBE/78-GALeng-webbe.json
+Ephesians,build/json/WEBBE/79-EPHeng-webbe.json
+Philippians,build/json/WEBBE/80-PHPeng-webbe.json
+Colossians,build/json/WEBBE/81-COLeng-webbe.json
+1 Thessalonians,build/json/WEBBE/82-1THeng-webbe.json
+2 Thessalonians,build/json/WEBBE/83-2THeng-webbe.json
+1 Timothy,build/json/WEBBE/84-1TIeng-webbe.json
+2 Timothy,build/json/WEBBE/85-2TIeng-webbe.json
+Titus,build/json/WEBBE/86-TITeng-webbe.json
+Philemon,build/json/WEBBE/87-PHMeng-webbe.json
+Hebrews,build/json/WEBBE/88-HEBeng-webbe.json
+James,build/json/WEBBE/89-JASeng-webbe.json
+1 Peter,build/json/WEBBE/90-1PEeng-webbe.json
+2 Peter,build/json/WEBBE/91-2PEeng-webbe.json
+1 John,build/json/WEBBE/92-1JNeng-webbe.json
+2 John,build/json/WEBBE/93-2JNeng-webbe.json
+3 John,build/json/WEBBE/94-3JNeng-webbe.json
+Jude,build/json/WEBBE/95-JUDeng-webbe.json
+Revelation,build/json/WEBBE/96-REVeng-webbe.json

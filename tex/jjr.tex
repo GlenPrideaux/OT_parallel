@@ -14,13 +14,22 @@
 {
 \renewcommand{\bookintrotext}{%
 \textit{
-NOTE: Our Greek reference source, Rahlfs, lists separate readings for the two main texts, Codex Vaticanus (B) and Codex Alexandrinus (A), in part of chapters 15, 18 and 19 of Joshua. Vaticanus is Rahlfs' principal source (and therefore also ours). For these chapters the alternate Alexandrinus reading is shown in a third column. The translation for this third column is AI-generated and has not been manually checked.
+NOTE: Our Greek reference source, Rahlfs, lists alternate readings based on Codex Alexandrinus (A) in part of chapters 15, 18 and 19 of Joshua. For these chapters the alternate Alexandrinus reading is shown in a third column. Rahlfs is a critical text with a strong preference for the reading of Codex Vaticanus (B), so to distinguish the columns we have labelled them for these two principal manuscripts, B and A (even though the `B' text may incorporate readings from other ancient Greek witnesses). The translation for this third column is AI-generated and has not been manually checked, however you will note that the differences lie principally in place names. The rendering of these place names in the English text is tricky: it can be difficult to tell if a place is a single name, or two or more. For example, in 19:13 is it ``Remmonaa Matharaoza'' or ``Remmona Amathar Aoza'' or something else? Note also that the absence of a verse in this third column does not mean the corresponding verse is absent in the Codex Alexandrinus, only that Rahlfs does not list it separately.
 }
 }
 \renewcommand{\columnCHead}{\columnHead{LXX [A]}}
 \renewcommand{\columnBHead}{\columnHead{LXX [B]}}
 \input{\sourcedir/007-Joshua_parallel.tex}
 }
+{
+\renewcommand{\bookintrotext}{%
+\textit{
+NOTE: Our Greek reference source, Rahlfs, lists alternate readings based on Codex Alexandrinus (A) for all of the book of Judges. In this edition the alternate Alexandrinus reading is shown in a third column. Rahlfs is a critical text with a strong preference for the reading of Codex Vaticanus (B), so to distinguish the columns we have labelled them for these two principal manuscripts, B and A (even though the `B' text may incorporate readings from other ancient Greek witnesses). The translation for this third column is AI-generated and has not been manually checked.
+}
+}
+\renewcommand{\columnCHead}{\columnHead{LXX [A]}}
+\renewcommand{\columnBHead}{\columnHead{LXX [B]}}
 \input{\sourcedir/008-Judges_parallel.tex}
+}
 \input{\sourcedir/009-Ruth_parallel.tex}
 \finishdocument

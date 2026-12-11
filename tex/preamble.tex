@@ -6,6 +6,8 @@
 \usepackage[hidelinks, linktoc=all, colorlinks=true, linkcolor=blue, hyperfootnotes=false]{hyperref}
 \usepackage{needspace}
 \usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.misc}
 \usepackage{fancyhdr}
 \usepackage{alphalph}
 \usepackage{multicol}
@@ -150,11 +152,17 @@
 }
 \newcommand{\columnHead}[1]{%
   \hspace*{-0.5\verselabelwidth}%
-  \small (#1)\par
-  \setcounter{footnote}{0}
-%  \typeout{*** XFN *** reset check: col=#1\space firstchapter=\iffirstchapter TRUE\else FALSE\fi, xfootnote before=\arabic{xfootnote}}
-%  \iffirstchapter\setcounter{xfootnote}{0}\fi
-}  
+%  \small (#1)\par
+%  \setcounter{footnote}{0}
+  \tikz[baseline=(label.base)]{%
+    \node[rounded rectangle, fill=black, text=white,
+          font=\small\bfseries,
+          inner xsep=.35em, inner ysep=.18em,
+          outer sep=0pt] (label) {#1\strut};%
+  }%
+  \par
+  \setcounter{footnote}{0}%
+}
 \newcommand{\columnAHead}{\columnHead{WEB}}
 \newcommand{\columnBHead}{\columnHead{LXX}}
 \newcommand{\columnCHead}{\columnHead{AT}}

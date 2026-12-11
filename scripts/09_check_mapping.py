@@ -64,6 +64,7 @@ def main():
     if web == None:
         raise ValueError(f"No mapping found for book name: {args.book}")
 
+#    print(f"web={web}\nwebbe={webbe}\nbrenton={brenton}\nprideaux={prideaux}\n\n")
     # use the mapping override file ... if it doesn't exist fall back to the generated mapping file
     MAP = ROOT / "data" / "mapping" / (Path(web).stem + ".csv")
     if not MAP.exists():
@@ -81,7 +82,7 @@ def main():
         source = LXX
     else:
         raise ValueError("Invalid source: we only recognise web, Brenton and Prideaux.")
-#    print(f"MAP={MAP}\nMT={MT}\nLXX={LXX}\nOUT={OUT}")
+#    print(f"MAP={MAP}\nMT={MT}\nLXX={LXX}\nPrideaux={Prideaux}\nsource={source}")
 #    print(LXX.read_text(encoding="utf-8"))
     dict = json.loads(source.read_text(encoding="utf-8"))
 
