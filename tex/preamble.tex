@@ -155,10 +155,11 @@
 %  \small (#1)\par
 %  \setcounter{footnote}{0}
   \tikz[baseline=(label.base)]{%
-    \node[rounded rectangle, fill=black, text=white,
+    \node[rounded rectangle, fill=gray, text=white,
           font=\small\bfseries,
           inner xsep=.35em, inner ysep=.18em,
-          outer sep=0pt] (label) {#1\strut};%
+          minimum width=\dimexpr\columnwidth + 0.75\verselabelwidth\relax,
+          outer sep=0pt] (label) {\footnotesize #1\strut};%
   }%
   \par
   \setcounter{footnote}{0}%
