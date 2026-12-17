@@ -54,3 +54,5 @@
 (\bsacrifice of )?\bpeace-offering\b	sacrifice of deliverance
 (\b\w+) of a year old\b	year-old \1
 \\add\s+(is|are|were|to be|am|was|will be)\\add\*	\1
+\bmount Ephraim\b	the hill country of Ephraim
+\b\\f \+ \\fr [0-9]+:[0-9]+ \\fqa Gr. \\ft from days to days.\\f\*from year to year\b	from time to time

@@ -1,37 +1,46 @@
+\ifdefined\sourcedir\let\finishdocument\relax\else
+  \def\local{}
+  \def\finishdocument{\end{document}}
+  \input{preamble.tex}
+  \begin{document}
+  \def\propertitle{Samuel and the Kings }
+  \frontmatter
+  \input{title.tex}
+  \input{copyright.tex}
+  \input{intro.tex}
+  \mainmatter
+\fi
 
 % probably need to bracket this with some renewcommands
 {
 \renewcommand{\columnCHead}{%
-    \hspace*{-0.5\verselabelwidth}%
-    \small (P)\par
+    \columnHead{P}
 }
-\renewcommand{\BookHeading}[1]{%
-  \cleardoublepage
-  \chapter*{#1}
-    \addcontentsline{toc}{chapter}{#1}
-  \fancyhead[LE]{#1}
+\renewcommand{\bookintrotext}{%
   \textit{The books of 1 and 2 Samuel and the first chapter and a bit
   of 1 Kings are notoriously problematic in the Masoretic Text (MT) that
   English Bibles are mostly translated from. The Old Greek that forms
   the text for the Septuatint (LXX) fixes some of the MT's errors, but
-  has its own problems. There exists a
+  has its own problems, and there are also differences between our two principal sources for this text. The text we have marked here as (LXX) is based on Rahlfs text that is drawn mostly from Codex Vaticanus but also draws on Codex Alexandrinus and other Greek sources.} \par
+  \hspace*{1.2em}\textit{There exists a
 family of Hebrew and Greek copies that are sometimes called the
 ``Palestinian'' copies. These copies include the ``Lucianic'' Greek copies and 
 Hebrew Dead Sea Scrolls of Samuel, particularly that called 4Q51, also
 called 4QSam\textsuperscript{a}. For the more obvious errors or
-omissions, many English translations will fill the gap with the
+omissions, many English translations (including the WEB) will fill the gap with the
 reading from the Palestinian copies, but many remain uncorrected. In
   this edition we present a translation of the Palestinian text
   labelled (P) in a third column beside the World English Bible and
   an English translation of the Septuagint. This third column extends
   from the beginning of 1 Samuel to the second chapter of 1
   Kings. (The (P) text does not stop there, but after that point the
-  MT is no longer unreliable.) }
+  MT is no longer as unreliable.) Note that the translation of the P text follows a more literal word-for-word approach than is used in either the WEB or Brenton's LXX where a number of idioms are rendered into idiomatic English.}
 }
 
 \input{\sourcedir/010-1_Samuel_parallel.tex}
-\input{\sourcedir/011-2_Samuel_parallel.tex}
-\input{\sourcedir/012-1_Kings_parallel.tex}
+%\input{\sourcedir/011-2_Samuel_parallel.tex}
+%\input{\sourcedir/012-1_Kings_parallel.tex}
 }
-\input{\sourcedir/013-2_Kings_parallel.tex}
+%\input{\sourcedir/013-2_Kings_parallel.tex}
 
+\finishdocument
