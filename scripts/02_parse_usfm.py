@@ -227,6 +227,7 @@ def normalise_line(line: str) -> str:
     line = line.replace(r"\sc\sc*","")
     line = line.replace(r"\sup\sup*","")
     line = line.replace(r"\qs\qs*","")
+    line = line.replace(r"\zalex\zalex*","")
 
     line = line.replace("\\add*", ADD_CLOSE)
     line = line.replace("\\add ", ADD_OPEN)
@@ -236,6 +237,8 @@ def normalise_line(line: str) -> str:
     line = line.replace("\\sup ", SUP_OPEN)
     line = line.replace("\\qs*", QS_CLOSE)
     line = line.replace("\\qs ", QS_OPEN)
+    line = line.replace("\\zalex*", ZALEX_CLOSE)
+    line = line.replace("\\zalex ", ZALEX_OPEN)
 
     
     line = line.replace(LRM_UNICODE, "")

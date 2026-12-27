@@ -66,6 +66,8 @@ def render_markers(escaped_text: str) -> str:
             .replace(FX_CLOSE, "}")
             .replace(QS_OPEN, r"\hfill\textit{")
             .replace(QS_CLOSE, "}")
+            .replace(ZALEX_OPEN, r"\zalex{")
+            .replace(ZALEX_CLOSE, "}")
             .replace(BREAK, r"\Bskip{}")
            )
 
