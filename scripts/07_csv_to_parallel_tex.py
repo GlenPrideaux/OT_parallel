@@ -48,6 +48,7 @@ def esc(s: str) -> str:
     s = s.replace("&", r"\&").replace("%", r"\%").replace("$", r"\$")
     s = s.replace("#", r"\#").replace("_", r"\_").replace("{", r"\{").replace("}", r"\}")
     s = s.replace("~", r"\textasciitilde{}").replace("^", r"\textasciicircum{}")
+    s = s.replace(r"...", r"\ldots{}")
     return s
 
 def render_markers(escaped_text: str) -> str:
